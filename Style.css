@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap');
+body {
+  background-color: #e6eff6;
+  font-family: "Karla", sans-serif;
+  display: flex;               
+  justify-content: center;     
+  align-items: center;         
+  min-height: 100vh;           
+  margin: 0;
+}
+
+
+.Card {
+  width: 700px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+.Join {
+  background-color: white;
+  padding: 32px;
+}
+
+.Join h3 {
+  color: #2bb4b1;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.Join h4 {
+  color: rgb(192, 223, 52);
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.Join p {
+  color: rgba(152, 166, 189, 0.7);
+  font-size: 16px;
+}
+
+
+.Price {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  color: white;
+}
+
+.subscription {
+  background-color: rgb(42, 178, 175);
+  padding: 30px;
+}
+
+.subscription h4 {
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price-row h2 {
+  font-size: 2rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.price-row .per {
+  color: rgba(229, 239, 245, 0.7);
+  font-size: 1rem;
+}
+
+.subscription .extra {
+  margin: 15px 0 25px;
+  color: #fff;
+  text-align: left;
+}
+
+.subscription button {
+  background-color: hsl(71, 73%, 54%);
+  border: none;
+  padding: 15px;
+  width: 100%;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+}
+
+.subscription button:hover {
+  background-color: #a5c92e; 
+}
+
+.why {
+  background-color: rgb(75, 190, 188);
+  padding: 30px;
+}
+
+.why h4 {
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.why p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.65);
+}
